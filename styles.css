@@ -1,0 +1,25 @@
+body {
+    background-color: #050505;
+    color: #e0e0e0;
+}
+
+.m-gradient-text {
+    background: linear-gradient(90deg, #6ea2d5 0%, #2a2a7a 50%, #8b0000 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.m-stripe-border {
+    border-bottom: 2px solid transparent;
+    border-image: linear-gradient(90deg, #6ea2d5, #2a2a7a, #8b0000) 1;
+}
+
+.m-stripe-left {
+    border-left: 3px solid transparent;
+    border-image: linear-gradient(to bottom, #6ea2d5, #2a2a7a, #8b0000) 1;
+}
+
+.clip-slant {
+    clip-path: polygon(0 0, 100% 0, 95% 100%, 0% 100%);
+}
